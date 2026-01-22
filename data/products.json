@@ -1,0 +1,115 @@
+[
+  {
+    "id": "1",
+    "name": "Футболка классическая",
+    "price": 1999,
+    "oldPrice": 2499,
+    "images": [
+      "/images/product1-1.jpg",
+      "/images/product1-2.jpg"
+    ],
+    "description": "Классическая футболка из премиального хлопка. Удобная посадка, универсальный стиль.",
+    "material": "Хлопок",
+    "composition": "100% хлопок",
+    "care": "Стирка при 30°C, не отбеливать",
+    "category": "tshirts",
+    "gender": "unisex",
+    "sizes": ["S", "M", "L", "XL"],
+    "externalUrl": "https://brand.com/product/1",
+    "isNew": true,
+    "isPopular": true
+  },
+  {
+    "id": "2",
+    "name": "Худи оверсайз",
+    "price": 4999,
+    "oldPrice": 5999,
+    "images": [
+      "/images/product2-1.jpg",
+      "/images/product2-2.jpg"
+    ],
+    "description": "Удобное худи оверсайз с капюшоном. Мягкая ткань, свободный крой.",
+    "material": "Хлопок, Полиэстер",
+    "composition": "80% хлопок, 20% полиэстер",
+    "care": "Стирка при 30°C, щадящий режим",
+    "category": "hoodies",
+    "gender": "unisex",
+    "sizes": ["M", "L", "XL", "XXL"],
+    "externalUrl": "https://brand.com/product/2",
+    "isNew": true,
+    "isPopular": true
+  },
+  {
+    "id": "3",
+    "name": "Джинсы классические",
+    "price": 3999,
+    "images": [
+      "/images/product3-1.jpg"
+    ],
+    "description": "Классические джинсы прямого кроя. Универсальная модель на каждый день.",
+    "material": "Деним",
+    "composition": "98% хлопок, 2% эластан",
+    "care": "Стирка при 30°C, сушка в тени",
+    "category": "jeans",
+    "gender": "male",
+    "sizes": ["28", "30", "32", "34", "36"],
+    "externalUrl": "https://brand.com/product/3",
+    "isPopular": true
+  },
+  {
+    "id": "4",
+    "name": "Платье летнее",
+    "price": 3499,
+    "oldPrice": 3999,
+    "images": [
+      "/images/product4-1.jpg",
+      "/images/product4-2.jpg"
+    ],
+    "description": "Легкое летнее платье свободного кроя. Идеально для теплой погоды.",
+    "material": "Хлопок",
+    "composition": "100% хлопок",
+    "care": "Стирка при 30°C, деликатный режим",
+    "category": "dresses",
+    "gender": "female",
+    "sizes": ["XS", "S", "M", "L"],
+    "externalUrl": "https://brand.com/product/4",
+    "isNew": true
+  },
+  {
+    "id": "5",
+    "name": "Кроссовки спортивные",
+    "price": 5999,
+    "images": [
+      "/images/product5-1.jpg"
+    ],
+    "description": "Удобные спортивные кроссовки для повседневной носки и тренировок.",
+    "material": "Текстиль, синтетика",
+    "composition": "Верх: текстиль, подошва: резина",
+    "care": "Протирать влажной тряпкой",
+    "category": "shoes",
+    "gender": "unisex",
+    "sizes": ["38", "39", "40", "41", "42", "43", "44"],
+    "externalUrl": "https://brand.com/product/5",
+    "isPopular": true
+  },
+  {
+    "id": "6",
+    "name": "Куртка ветровка",
+    "price": 6999,
+    "oldPrice": 7999,
+    "images": [
+      "/images/product6-1.jpg",
+      "/images/product6-2.jpg"
+    ],
+    "description": "Легкая ветровка с капюшоном. Защита от ветра и дождя.",
+    "material": "Полиэстер",
+    "composition": "100% полиэстер",
+    "care": "Стирка при 30°C",
+    "category": "jackets",
+    "gender": "unisex",
+    "sizes": ["S", "M", "L", "XL"],
+    "externalUrl": "https://brand.com/product/6",
+    "isNew": true
+  }
+]
+
