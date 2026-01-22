@@ -5,9 +5,9 @@ import { useSearchParams } from 'next/navigation'
 import { Header } from '@/components/Header'
 import { BottomNavigation } from '@/components/BottomNavigation'
 import { ProductGrid } from '@/components/ProductGrid'
-import { products, categories, filterProducts, type SortOption } from '@/lib/products'
+import { products, categories, filterProducts } from '@/lib/products'
 import { useTelegram } from '@/components/TelegramProvider'
-import { FilterState } from '@/lib/types'
+import { FilterState, SortOption } from '@/lib/types'
 
 function CatalogContent() {
   const searchParams = useSearchParams()
